@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" fill="none" role="img" aria-label="Memovoff — C++ / Python developer. Telegram bots, automation, backend.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" fill="none" role="img" aria-label="Memovoff ? Python / JavaScript developer. Interactive graphics, simulations, bots.">
   <defs>
     <pattern id="grid" width="64" height="64" patternUnits="userSpaceOnUse">
       <path d="M64 0H0V64" stroke="#F2F0EB" stroke-opacity="0.035" stroke-width="1"/>
@@ -48,19 +48,19 @@
   <path d="M80 74H1200" stroke="#F2F0EB" stroke-opacity="0.14"/>
 
   <!-- main -->
-  <text x="80" y="130" fill="#FF2B2B" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="700" letter-spacing="5">C++ / PYTHON DEVELOPER</text>
+  <text x="80" y="130" fill="#FF2B2B" font-family="Consolas, 'Courier New', monospace" font-size="14" font-weight="700" letter-spacing="5">PYTHON / JAVASCRIPT DEVELOPER</text>
 
   <!-- restrained offset print effect -->
   <text x="86" y="238" fill="#FF2B2B" opacity="0.5" font-family="'Arial Black', Impact, 'Segoe UI', sans-serif" font-weight="900" font-size="108" letter-spacing="3">MEMOVOFF</text>
   <text x="80" y="232" fill="#F2F0EB" font-family="'Arial Black', Impact, 'Segoe UI', sans-serif" font-weight="900" font-size="108" letter-spacing="3">MEMOVOFF</text>
 
   <rect x="80" y="254" width="112" height="2" fill="#FF2B2B"/>
-  <text x="80" y="286" fill="#A3A3A3" font-family="Consolas, 'Courier New', monospace" font-size="16" letter-spacing="2.5">TELEGRAM BOTS · AUTOMATION · BACKEND</text>
+  <text x="80" y="286" fill="#A3A3A3" font-family="Consolas, 'Courier New', monospace" font-size="16" letter-spacing="2.5">INTERACTIVE GRAPHICS · SIMULATIONS · BOTS</text>
 
   <!-- bottom line -->
   <path d="M80 312H1200" stroke="#F2F0EB" stroke-opacity="0.14"/>
   <g font-family="Consolas, 'Courier New', monospace" font-size="10" letter-spacing="2" fill="#6B6B6B">
-    <text x="80" y="336">BOTS / AUTOMATION / BACKEND</text>
+    <text x="80" y="336">GRAPHICS / SIMULATIONS / BOTS</text>
     <text x="1200" y="336" text-anchor="end">TELEGRAM @MEMOVOFF</text>
   </g>
 </svg>
